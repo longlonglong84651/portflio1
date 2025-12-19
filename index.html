@@ -14,10 +14,14 @@
                 <a href="#home">Portfolio</a>
             </div>
             <ul class="nav-menu" id="navMenu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#home" class="nav-link" data-ko="홈" data-en="Home">Home</a></li>
+                <li><a href="#projects" class="nav-link" data-ko="프로젝트" data-en="Projects">Projects</a></li>
+                <li><a href="#contact" class="nav-link" data-ko="연락하기" data-en="Contact">Contact</a></li>
             </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" id="langKo" data-lang="ko">한</button>
+                <button class="lang-btn" id="langEn" data-lang="en">EN</button>
+            </div>
             <div class="hamburger" id="hamburger">
                 <span></span>
                 <span></span>
@@ -29,17 +33,13 @@
     <!-- 히어로 섹션 -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <h1 class="hero-title">안녕하세요,<br>개발자입니다</h1>
-            <p class="hero-subtitle">창의적인 솔루션을 만드는 프론트엔드 개발자</p>
-            <a href="#projects" class="cta-button">프로젝트 보기</a>
+            <h1 class="hero-title" data-ko="안녕하세요,<br>개발자입니다" data-en="Hello,<br>I'm a Developer">안녕하세요,<br>개발자입니다</h1>
+            <p class="hero-subtitle" data-ko="창의적인 솔루션을 만드는 프론트엔드 개발자" data-en="Frontend Developer Creating Creative Solutions">창의적인 솔루션을 만드는 프론트엔드 개발자</p>
+            <a href="#projects" class="cta-button" data-ko="프로젝트 보기" data-en="View Projects">프로젝트 보기</a>
         </div>
         <div class="hero-image">
             <div class="hero-image-placeholder">
-                <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="200" cy="200" r="150" fill="#065f46" opacity="0.2"/>
-                    <circle cx="200" cy="200" r="100" fill="#065f46" opacity="0.3"/>
-                    <circle cx="200" cy="200" r="50" fill="#065f46"/>
-                </svg>
+                <img src="HERO IMAGE.jpg" alt="Portfolio" class="hero-photo">
             </div>
         </div>
     </section>
@@ -47,8 +47,8 @@
     <!-- 프로젝트 섹션 -->
     <section id="projects" class="projects">
         <div class="container">
-            <h2 class="section-title">프로젝트</h2>
-            <p class="section-subtitle">최근 작업한 프로젝트들을 소개합니다</p>
+            <h2 class="section-title" data-ko="프로젝트" data-en="Projects">프로젝트</h2>
+            <p class="section-subtitle" data-ko="최근 작업한 프로젝트들을 소개합니다" data-en="Here are some of my recent projects">최근 작업한 프로젝트들을 소개합니다</p>
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-image">
@@ -61,14 +61,14 @@
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">프로젝트 1</h3>
-                        <p class="project-description">모던한 웹 애플리케이션 개발 프로젝트입니다. 사용자 경험을 중시한 인터페이스 디자인과 최신 기술 스택을 활용했습니다.</p>
+                        <h3 class="project-title" data-ko="프로젝트 1" data-en="Project 1">프로젝트 1</h3>
+                        <p class="project-description" data-ko="모던한 웹 애플리케이션 개발 프로젝트입니다. 사용자 경험을 중시한 인터페이스 디자인과 최신 기술 스택을 활용했습니다." data-en="A modern web application development project. Utilized user experience-focused interface design and the latest technology stack.">모던한 웹 애플리케이션 개발 프로젝트입니다. 사용자 경험을 중시한 인터페이스 디자인과 최신 기술 스택을 활용했습니다.</p>
                         <div class="project-tags">
                             <span class="tag">HTML</span>
                             <span class="tag">CSS</span>
                             <span class="tag">JavaScript</span>
                         </div>
-                        <a href="#" class="project-link">자세히 보기 →</a>
+                        <a href="#" class="project-link" data-ko="자세히 보기 →" data-en="View Details →">자세히 보기 →</a>
                     </div>
                 </div>
 
@@ -83,14 +83,14 @@
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">프로젝트 2</h3>
-                        <p class="project-description">반응형 웹사이트 제작 프로젝트입니다. 다양한 디바이스에서 최적의 사용자 경험을 제공하도록 설계되었습니다.</p>
+                        <h3 class="project-title" data-ko="프로젝트 2" data-en="Project 2">프로젝트 2</h3>
+                        <p class="project-description" data-ko="반응형 웹사이트 제작 프로젝트입니다. 다양한 디바이스에서 최적의 사용자 경험을 제공하도록 설계되었습니다." data-en="A responsive website development project. Designed to provide optimal user experience across various devices.">반응형 웹사이트 제작 프로젝트입니다. 다양한 디바이스에서 최적의 사용자 경험을 제공하도록 설계되었습니다.</p>
                         <div class="project-tags">
                             <span class="tag">React</span>
                             <span class="tag">TypeScript</span>
                             <span class="tag">Tailwind</span>
                         </div>
-                        <a href="#" class="project-link">자세히 보기 →</a>
+                        <a href="#" class="project-link" data-ko="자세히 보기 →" data-en="View Details →">자세히 보기 →</a>
                     </div>
                 </div>
 
@@ -105,14 +105,14 @@
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">프로젝트 3</h3>
-                        <p class="project-description">인터랙티브 대시보드 개발 프로젝트입니다. 실시간 데이터 시각화와 직관적인 사용자 인터페이스를 구현했습니다.</p>
+                        <h3 class="project-title" data-ko="프로젝트 3" data-en="Project 3">프로젝트 3</h3>
+                        <p class="project-description" data-ko="인터랙티브 대시보드 개발 프로젝트입니다. 실시간 데이터 시각화와 직관적인 사용자 인터페이스를 구현했습니다." data-en="An interactive dashboard development project. Implemented real-time data visualization and intuitive user interface.">인터랙티브 대시보드 개발 프로젝트입니다. 실시간 데이터 시각화와 직관적인 사용자 인터페이스를 구현했습니다.</p>
                         <div class="project-tags">
                             <span class="tag">Vue.js</span>
                             <span class="tag">D3.js</span>
                             <span class="tag">Node.js</span>
                         </div>
-                        <a href="#" class="project-link">자세히 보기 →</a>
+                        <a href="#" class="project-link" data-ko="자세히 보기 →" data-en="View Details →">자세히 보기 →</a>
                     </div>
                 </div>
             </div>
@@ -122,22 +122,22 @@
     <!-- 연락처 섹션 -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title">연락하기</h2>
-            <p class="section-subtitle">프로젝트나 협업에 관심이 있으시다면 언제든지 연락주세요</p>
+            <h2 class="section-title" data-ko="연락하기" data-en="Contact">연락하기</h2>
+            <p class="section-subtitle" data-ko="프로젝트나 협업에 관심이 있으시다면 언제든지 연락주세요" data-en="Feel free to reach out if you're interested in projects or collaboration">프로젝트나 협업에 관심이 있으시다면 언제든지 연락주세요</p>
             <form class="contact-form" id="contactForm">
                 <div class="form-group">
-                    <label for="name">이름</label>
+                    <label for="name" data-ko="이름" data-en="Name">이름</label>
                     <input type="text" id="name" name="name" required>
                 </div>
                 <div class="form-group">
-                    <label for="email">이메일</label>
+                    <label for="email" data-ko="이메일" data-en="Email">이메일</label>
                     <input type="email" id="email" name="email" required>
                 </div>
                 <div class="form-group">
-                    <label for="message">메시지</label>
+                    <label for="message" data-ko="메시지" data-en="Message">메시지</label>
                     <textarea id="message" name="message" rows="5" required></textarea>
                 </div>
-                <button type="submit" class="submit-button">보내기</button>
+                <button type="submit" class="submit-button" data-ko="보내기" data-en="Send">보내기</button>
             </form>
         </div>
     </section>
